@@ -84,7 +84,7 @@
     <spring-boot.version>4.1.1</spring-boot.version>
     <spring-vault.version>4.1.1</spring-vault.version>
     <spring.cloud-version>2025.1.4</spring.cloud-version>
-    <spring.security.version>7.0.6</spring.security.version>
+    <spring.security.version>7.1.2</spring.security.version>
     <springdoc-maven.version>1.5</springdoc-maven.version>
     <springdoc.version>3.2.0</springdoc.version>
     <system-stubs-jupiter.version>2.1.8</system-stubs-jupiter.version>
@@ -620,8 +620,8 @@
               <includes>
                 <include>.gitignore</include>
               </includes>
-              <trimTrailingWhitespace></trimTrailingWhitespace>
-              <endWithNewline></endWithNewline>
+              <trimTrailingWhitespace/>
+              <endWithNewline/>
               <indent>
                 <tabs>true</tabs>
                 <spacesPerTab>4</spacesPerTab>
@@ -633,7 +633,7 @@
               <include>src/main/java/**/*.java</include>
               <include>src/test/java/**/*.java</include>
             </includes>
-            <removeUnusedImports></removeUnusedImports>
+            <removeUnusedImports/>
             <googleJavaFormat>
               <style>GOOGLE</style>
               <version>${google-java-format.version}</version>
@@ -714,7 +714,7 @@
         </os>
       </activation>
       <properties>
-        <script.extension></script.extension>
+        <script.extension/>
       </properties>
     </profile>
   </profiles>
